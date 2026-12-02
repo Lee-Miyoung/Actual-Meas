@@ -1,8 +1,8 @@
 {
   "schema": "cheonginmaru.product-feed.v1",
-  "generatedAt": "2026-12-01T02:05:54.857Z",
+  "generatedAt": "2026-12-02T02:32:57.483Z",
   "source": "Lee-Miyoung/maru_calc",
-  "digest": "9e28da8b64ad771c3d2f83c268b71047194790d3406202e3bfc8dab24c934695",
+  "digest": "1c0acca1a292575e12860a1abb27848ec9304bff8f8834d0e32e203ccf5c40e5",
   "rows": [
     {
       "brand": "동화자연마루",
@@ -4648,7 +4648,7 @@
     {
       "brand": "구정마루",
       "name": "타일형_리브(직사각)",
-      "model": "스톤 그레이",
+      "model": "스톤 그레이(단종)",
       "spec": "393*797*7.7T(10pcs)",
       "category": "마루"
     },
@@ -4795,7 +4795,7 @@
     {
       "brand": "구정마루",
       "name": "타일형_젠(정각)",
-      "model": "스톤그레이",
+      "model": "스톤그레이 (단종)",
       "spec": "597*597*8.7T(9pcs)",
       "category": "마루"
     },
