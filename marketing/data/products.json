@@ -1,8 +1,8 @@
 {
   "schema": "cheonginmaru.product-feed.v1",
-  "generatedAt": "2026-12-04T07:57:08.030Z",
+  "generatedAt": "2026-12-07T08:14:23.354Z",
   "source": "Lee-Miyoung/maru_calc",
-  "digest": "04bc9e36319b130759d45e9d4c7ea92e2db584658c4b728def89ec513a71b186",
+  "digest": "92a1741e70e7969576866b9a61c9fd211f6f42748859f2757593a61b9a37bfad",
   "rows": [
     {
       "brand": "동화자연마루",
@@ -2898,7 +2898,7 @@
     {
       "brand": "한솔홈데코",
       "name": "합판_울트라165",
-      "model": "보르드오크",
+      "model": "보르도오크",
       "spec": "165*1205*7.5T(16pcs)",
       "category": "마루"
     },
