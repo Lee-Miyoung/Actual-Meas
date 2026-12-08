@@ -1,8 +1,8 @@
 {
   "schema": "cheonginmaru.product-feed.v1",
-  "generatedAt": "2026-12-07T08:14:23.354Z",
+  "generatedAt": "2026-12-08T02:00:30.377Z",
   "source": "Lee-Miyoung/maru_calc",
-  "digest": "92a1741e70e7969576866b9a61c9fd211f6f42748859f2757593a61b9a37bfad",
+  "digest": "db20c89973af11e84818cd2f575224b150755232b6d4ea2df8bcbd5c9fc2083c",
   "rows": [
     {
       "brand": "동화자연마루",
@@ -1693,14 +1693,14 @@
     },
     {
       "brand": "동화자연마루",
-      "name": "강화마루_스톤 390",
+      "name": "강화마루_스톤 325",
       "model": "사하라ST502",
       "spec": "325*800*8T(12pcs)",
       "category": "마루"
     },
     {
       "brand": "동화자연마루",
-      "name": "강화마루_스톤 390",
+      "name": "강화마루_스톤 325",
       "model": "웨이브ST501",
       "spec": "325*800*8T(12pcs)",
       "category": "마루"
