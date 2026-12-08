@@ -1,8 +1,8 @@
 {
   "schema": "cheonginmaru.product-feed.v1",
-  "generatedAt": "2026-12-08T02:00:30.377Z",
+  "generatedAt": "2026-12-08T18:28:55.807Z",
   "source": "Lee-Miyoung/maru_calc",
-  "digest": "db20c89973af11e84818cd2f575224b150755232b6d4ea2df8bcbd5c9fc2083c",
+  "digest": "1f1c1ab81822a6392d69739cc78c38bba42bae53cdb0f81c3813799ab94f4534",
   "rows": [
     {
       "brand": "동화자연마루",
@@ -7372,126 +7372,126 @@
       "brand": "LX하우시스",
       "name": "에디톤 450(직사각)",
       "model": "솔티 애쉬",
-      "spec": "450*900*5T(8pcs)",
+      "spec": "450*900*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 450(직사각)",
       "model": "솔티 크림",
-      "spec": "450*900*5T(8pcs)",
+      "spec": "450*900*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 450(직사각)",
       "model": "샌드 아이보리",
-      "spec": "450*900*5T(8pcs)",
+      "spec": "450*900*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 450(직사각)",
       "model": "콘크리트 라이트",
-      "spec": "450*900*5T(8pcs)",
+      "spec": "450*900*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 450(직사각)",
       "model": "라임 베이지",
-      "spec": "450*900*5T(8pcs)",
+      "spec": "450*900*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 450(직사각)",
       "model": "코튼 베이지",
-      "spec": "450*900*5T(8pcs)",
+      "spec": "450*900*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 450(직사각)",
       "model": "새틴 브리즈",
-      "spec": "450*900*5T(8pcs)",
+      "spec": "450*900*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 450(직사각)",
       "model": "그레이 모하비",
-      "spec": "450*900*5T(8pcs)",
+      "spec": "450*900*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 450(직사각)",
       "model": "문스톤",
-      "spec": "450*900*5T(8pcs)",
+      "spec": "450*900*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 600(정각)",
       "model": "솔티 애쉬 스퀘어",
-      "spec": "600*600*5T(10pcs)",
+      "spec": "600*600*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 600(정각)",
       "model": "솔티 크림 스퀘어",
-      "spec": "600*600*5T(10pcs)",
+      "spec": "600*600*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 600(정각)",
       "model": "라임 베이지 스퀘어",
-      "spec": "600*600*5T(10pcs)",
+      "spec": "600*600*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 600(정각)",
       "model": "콘크리트 라이트",
-      "spec": "600*600*5T(10pcs)",
+      "spec": "600*600*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 600(정각)",
       "model": "코튼 베이지 스퀘어",
-      "spec": "600*600*5T(10pcs)",
+      "spec": "600*600*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 600(정각)",
       "model": "샌드 아이보리 스퀘어",
-      "spec": "600*600*5T(10pcs)",
+      "spec": "600*600*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 600(정각)",
       "model": "그레이 모하비 스퀘어",
-      "spec": "600*600*5T(10pcs)",
+      "spec": "600*600*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 600(정각)",
       "model": "새틴 브리즈 스퀘어",
-      "spec": "600*600*5T(10pcs)",
+      "spec": "600*600*5T(4pcs)",
       "category": "마루"
     },
     {
       "brand": "LX하우시스",
       "name": "에디톤 600(정각)",
       "model": "문 스톤 스퀘어",
-      "spec": "600*600*5T(10pcs)",
+      "spec": "600*600*5T(4pcs)",
       "category": "마루"
     },
     {
